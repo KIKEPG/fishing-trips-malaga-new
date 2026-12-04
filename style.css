@@ -1223,16 +1223,8 @@ video.hero-bg { object-position: 50% 38%; }
   margin: 0 auto;
   padding: 72px 32px 64px;
 }
-.footer-logo {
-  display: inline-flex;
-  align-items: center;
-  gap: 14px;
-  color: #fff;
-  font-size: 1.5rem;
-  font-weight: 600;
-  line-height: 1.25;
-}
-.footer-logo img { width: 64px; height: 64px; flex: none; }
+.footer-logo { display: inline-block; }
+.footer-logo img { display: block; width: 100px; height: 100px; }
 .footer-brand p {
   max-width: 340px;
   margin-top: 16px;
@@ -1321,7 +1313,7 @@ video.hero-bg { object-position: 50% 38%; }
   .footer-legal { column-gap: 24px; padding: 14px 96px 20px 20px; }
   .footer-legal span { width: 100%; }
   .footer-legal > * + *::before { content: none; }
-  .footer-title, .footer-logo { font-size: 1.25rem; }
+  .footer-title { font-size: 1.25rem; }
 }
 
 @media (max-width: 1024px) {
