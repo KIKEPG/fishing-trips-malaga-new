@@ -1868,12 +1868,6 @@
       <label data-i18n="labelPersonas" for="sfPersonas">Número de personas</label>
       <input type="number" id="sfPersonas" min="1" max="6" step="1" required data-i18n-ph="phPersonas" placeholder="Ej: 4">
 
-      <label data-i18n="labelPuerto">Puerto de salida</label>
-      <div class="sf-wa-float__radio-group">
-        <label><input type="radio" name="sfPuerto" value="malaga" checked> <span data-i18n="puertoMalaga">Málaga</span></label>
-        <label><input type="radio" name="sfPuerto" value="marbella"> <span data-i18n="puertoMarbella">Marbella</span></label>
-      </div>
-
       <label data-i18n="labelDuda" for="sfDuda">¿Alguna duda? (opcional)</label>
       <input type="text" id="sfDuda" data-i18n-ph="phDuda" placeholder="Ej: ¿incluye el material de pesca?">
 
@@ -1928,14 +1922,13 @@
         mesesAbrev: ["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"],
         labelHora: "Hora", hora0730: "7:30h", hora1600: "16:00h",
         labelPersonas: "Número de personas", phPersonas: "Ej: 4",
-        labelPuerto: "Puerto de salida", puertoMalaga: "Málaga", puertoMarbella: "Marbella",
         labelDuda: "¿Alguna duda? (opcional)", phDuda: "Ej: ¿incluye el material de pesca?",
         btnSubmit: "Continuar a WhatsApp",
         rangeSeparator: " al ",
         msgSaludo: (n) => `Hola! Soy ${n}.`,
-        msgCuerpo: (f1, f2, h, p, pt) => f1 === f2
-          ? `Quiero información sobre la excursión de pesca del ${f1} a las ${h} para ${p} persona(s), saliendo desde el puerto de ${pt}.`
-          : `Quiero información sobre la excursión de pesca. Estoy disponible entre el ${f1} y el ${f2}, prefiero la hora de las ${h}, para ${p} persona(s), saliendo desde el puerto de ${pt}.`,
+        msgCuerpo: (f1, f2, h, p) => f1 === f2
+          ? `Quiero información sobre la excursión de pesca del ${f1} a las ${h} para ${p} persona(s).`
+          : `Quiero información sobre la excursión de pesca. Estoy disponible entre el ${f1} y el ${f2}, prefiero la hora de las ${h}, para ${p} persona(s).`,
         msgDuda: "Duda:", msgCodigo: "Código:"
       },
       en: {
@@ -1950,14 +1943,13 @@
         mesesAbrev: ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
         labelHora: "Time", hora0730: "7:30am", hora1600: "4:00pm",
         labelPersonas: "Number of people", phPersonas: "E.g. 4",
-        labelPuerto: "Departure port", puertoMalaga: "Málaga", puertoMarbella: "Marbella",
         labelDuda: "Any questions? (optional)", phDuda: "E.g. is fishing gear included?",
         btnSubmit: "Continue on WhatsApp",
         rangeSeparator: " to ",
         msgSaludo: (n) => `Hi! I'm ${n}.`,
-        msgCuerpo: (f1, f2, h, p, pt) => f1 === f2
-          ? `I'd like information about the fishing trip on ${f1} at ${h} for ${p} people, departing from ${pt} port.`
-          : `I'd like information about a fishing trip. I'm available between ${f1} and ${f2}, I'd prefer the ${h} slot, for ${p} people, departing from ${pt} port.`,
+        msgCuerpo: (f1, f2, h, p) => f1 === f2
+          ? `I'd like information about the fishing trip on ${f1} at ${h} for ${p} people.`
+          : `I'd like information about a fishing trip. I'm available between ${f1} and ${f2}, I'd prefer the ${h} slot, for ${p} people.`,
         msgDuda: "Question:", msgCodigo: "Code:"
       }
     };
@@ -2135,15 +2127,12 @@
       const horaValue = horaInput ? horaInput.value : "0730";
       const horaLabel = horaValue === "0730" ? t.hora0730 : t.hora1600;
       const personas = document.getElementById("sfPersonas").value;
-      const puertoInput = document.querySelector('input[name="sfPuerto"]:checked');
-      const puertoValue = puertoInput ? puertoInput.value : "malaga";
-      const puertoLabel = puertoValue === "malaga" ? t.puertoMalaga : t.puertoMarbella;
       const duda = document.getElementById("sfDuda").value.trim();
 
       const codigo = generarCodigo();
       const utm = obtenerUTMsGuardados();
 
-      let mensaje = `${t.msgSaludo(nombre)} ${t.msgCuerpo(fechaDesde, fechaHasta, horaLabel, personas, puertoLabel)}\n`;
+      let mensaje = `${t.msgSaludo(nombre)} ${t.msgCuerpo(fechaDesde, fechaHasta, horaLabel, personas)}\n`;
       if (duda) mensaje += `${t.msgDuda} ${duda}\n`;
       if (utm && utm.utm_campaign) {
         mensaje += `Campaña: ${utm.utm_campaign} (${utm.utm_source}/${utm.utm_medium})\n`;
@@ -2162,7 +2151,7 @@
         fecha_hasta: fechaHasta,
         hora: horaValue,
         personas: personas,
-        puerto: puertoValue,
+        puerto: "malaga",
         idioma: isEN ? "en" : "es",
         codigo: codigo,
         utm_source: utm ? utm.utm_source : "",
