@@ -377,6 +377,47 @@ video.hero-bg { object-position: 50% 38%; }
   .trust-row { gap: 28px; }
 }
 
+/* Hero (26/12/2026): texto centrado sobre el vídeo que funde a azul corporativo (#22BFFF → #0A6F9E), dos títulos,
+   CTA ancho y, bajo el botón, tres datos clave, plataformas en fichas blancas y "+800" en píldora. Igual en desktop y móvil */
+.hero { align-items: flex-end; justify-content: center; }
+.hero-overlay { background: linear-gradient(180deg, rgba(10,111,158,0.55) 0%, rgba(14,135,190,0.4) 22%, rgba(14,135,190,0.5) 42%, rgba(14,135,190,0.82) 62%, #0A6F9E 84%, #0A6F9E 100%); }
+.hero-content { width: 100%; max-width: 880px; margin: 0 auto; padding: 0 24px 64px; gap: 20px; align-items: center; text-align: center; }
+.hero-content h1.eyebrow { display: inline-block; padding: 7px 18px; border-radius: 999px; background: rgba(255,255,255,0.88); color: #0A5F88; font-size: 0.8rem; font-weight: 500; letter-spacing: 1.5px; }
+.hero-content .h1 { font-size: 3.6rem; font-weight: 700; line-height: 1.1; margin-top: -2px; }
+.hero p { font-size: 1.1rem; line-height: 1.65; color: rgba(255,255,255,0.9); max-width: 720px; }
+.hero-content > div:has(> .btn-primary) { width: 100%; display: flex; justify-content: center; margin-top: 6px !important; }
+.hero .btn-primary { width: 100%; max-width: 340px; padding: 17px 24px; font-weight: 500; font-size: 1.05rem; box-shadow: none; }
+.hero-chips { order: 1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; max-width: 560px; margin: 0; padding: 14px 6px; list-style: none; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.18); border-radius: 14px; }
+.hero-chips li { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 0 10px; color: #FFFFFF; font-size: 0.95rem; font-weight: 500; line-height: 1.25; }
+.hero-chips li + li { border-left: 1px solid rgba(255,255,255,0.2); }
+.hero-chips svg { color: #B9EAFF; flex: none; }
+.trust-row { order: 2; align-items: center; gap: 14px; margin-top: 8px; }
+.trust-caption { font-size: 0.85rem; font-weight: 500; letter-spacing: 0; color: rgba(255,255,255,0.88); }
+.trust-badges { justify-content: center; gap: 10px; }
+.trust-badges img { width: 56px; height: 46px; border-radius: 10px; border: 0; background: #fff; padding: 4px; object-fit: contain; box-sizing: border-box; }
+.trust-rating { justify-content: center; gap: 10px; padding: 6px 16px 6px 6px; border-radius: 999px; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.22); }
+.trust-rating .why-proof img { width: 32px; height: 32px; margin-left: -10px; border-width: 2px; box-shadow: none; }
+.trust-rating .why-proof img:first-child { margin-left: 0; }
+.trust-text { font-size: 0.9rem; color: rgba(255,255,255,0.9); }
+.trust-text strong { color: #FFFFFF; font-weight: 700; }
+@media (max-width: 1024px) {
+  .hero-content .h1 { font-size: 3rem; }
+}
+@media (max-width: 768px) {
+  .hero { height: 100svh; min-height: 680px; max-height: 920px; }
+  .hero-overlay { background: linear-gradient(180deg, rgba(10,111,158,0.35) 0%, rgba(34,191,255,0) 14%, rgba(34,191,255,0) 30%, rgba(34,191,255,0.55) 44%, rgba(14,135,190,0.9) 60%, #0A6F9E 78%, #0A6F9E 100%); }
+  .hero-content { padding: 0 20px 32px; gap: 16px; }
+  .hero-content h1.eyebrow { padding: 6px 16px; background: rgba(255,255,255,0.85); font-size: 0.72rem; }
+  .hero-content .h1 { font-size: 2.1rem; line-height: 1.15; margin-top: -4px; }
+  .hero p { font-size: 0.95rem; line-height: 1.6; color: rgba(255,255,255,0.88); }
+  .hero-content > div:has(> .btn-primary) { margin-top: 4px !important; }
+  .hero-chips { max-width: 340px; padding: 12px 4px; }
+  .hero-chips li { flex-direction: column; gap: 6px; padding: 0 6px; font-size: 0.78rem; }
+  .trust-caption { font-size: 0.8rem; }
+  .trust-badges img { width: 52px; height: 44px; }
+  .trust-text { font-size: 0.85rem; }
+}
+
 /* Section: Intro Charter */
 .header + .intro-charter { padding-top: 184px; }
 @media (max-width: 1024px) { .header + .intro-charter { padding-top: 120px; } }
@@ -2251,4 +2292,69 @@ body > section:nth-of-type(n+3), body > footer {
   .seasons-table tbody th { font-size: 1.15rem; }
   .seasons-table td { margin-top: 10px; }
   .seasons-table td::before { content: attr(data-label); display: block; font-size: 0.8rem; font-weight: 600; color: var(--text-light-gray); }
+}
+
+/* Home · sección tras el hero, opción B del lienzo "Why Choose" (26/12/2026). Solo home (.intro-charter--b):
+   fondo blanco, foto rectangular con carrusel lento (fundido + zoom suave), miniaturas, lista con iconos y CTA + Yamaha */
+.intro-charter--b { background: #FFFFFF; justify-content: center; }
+.intro-charter--b .intro-image-wrapper { display: flex; flex-direction: column; align-items: center; gap: 22px; isolation: isolate; }
+.intro-charter--b .intro-image-wrapper::before {
+  content: ""; position: absolute; z-index: -1; left: -28px; top: 40px; width: 520px; height: 540px;
+  border-radius: 32px; background: rgba(34,191,255,0.16);
+}
+.intro-charter--b .intro-carousel { width: 520px; height: 600px; border-radius: 32px; background: #E6F6FD; box-shadow: 0 30px 60px -30px rgba(20,32,63,0.45); }
+.intro-charter--b .intro-slide {
+  object-position: center 30%; transform: scale(1.06);
+  transition: opacity 1.8s cubic-bezier(0.45, 0, 0.25, 1), transform 8s ease-out;
+}
+.intro-charter--b .intro-slide.active { transform: scale(1); }
+.intro-thumbs { display: flex; gap: 10px; }
+.intro-thumb {
+  width: 60px; height: 60px; padding: 0; border: 2px solid transparent; border-radius: 12px; overflow: hidden;
+  background: #E6F6FD; cursor: pointer; opacity: 0.55; transition: opacity 0.6s ease, border-color 0.6s ease;
+}
+.intro-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.intro-thumb.active { opacity: 1; border-color: var(--accent); }
+.intro-thumb:hover { opacity: 0.9; }
+.intro-thumb:focus-visible { outline: 3px solid #22BFFF; outline-offset: 3px; }
+.intro-charter--b .intro-content { max-width: 584px; gap: 20px; }
+.intro-charter--b .h2 { color: var(--text-dark); }
+.why-list { list-style: none; margin: 2px 0 0; padding: 0; }
+.why-list li { display: flex; align-items: center; gap: 16px; padding: 13px 0; font-size: 1.05rem; font-weight: 500; line-height: 1.45; color: var(--text-dark); }
+.why-list li + li { border-top: 1px solid rgba(20,32,63,0.08); }
+.why-icon {
+  width: 44px; height: 44px; flex: none; border-radius: 12px; display: flex; align-items: center; justify-content: center;
+  background: rgba(34,191,255,0.1); color: #0A6F9E;
+}
+.why-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 20px; margin-top: 6px; }
+.why-sponsor {
+  display: flex; align-items: center; gap: 14px; padding: 10px 20px 10px 10px;
+  background: #FFFFFF; border: 1px solid rgba(20,32,63,0.08); border-radius: 16px;
+}
+.why-sponsor-logo { width: 52px; height: 52px; flex: none; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: #FFFFFF; }
+.why-sponsor-logo img { width: 40px; height: 40px; object-fit: contain; }
+.why-sponsor-text { display: flex; flex-direction: column; line-height: 1.3; }
+.why-sponsor-text strong { font-size: 0.95rem; font-weight: 600; color: var(--text-dark); }
+.why-sponsor-text span { font-size: 0.82rem; color: #5A6478; }
+@media (prefers-reduced-motion: reduce) {
+  .intro-charter--b .intro-slide { transform: none; transition: opacity 0.4s ease; }
+  .intro-thumb { transition: none; }
+}
+/* Tablet y móvil: título arriba, luego la foto con miniaturas y después texto, lista y CTA */
+@media (max-width: 1024px) {
+  .intro-charter--b { gap: 0; align-items: stretch; }
+  .intro-charter--b .intro-content { display: contents; }
+  .intro-charter--b .h2 { order: -1; margin-bottom: 26px; }
+  .intro-charter--b .intro-image-wrapper { width: 100%; max-width: 520px; margin: 0 auto 26px; gap: 16px; }
+  .intro-charter--b .intro-image-wrapper::before { left: -10px; top: 22px; width: 100%; height: calc(100% - 120px); border-radius: 24px; }
+  .intro-charter--b .intro-carousel { width: 100%; height: auto; aspect-ratio: 7 / 8; border-radius: 24px; }
+  .intro-charter--b .why-list { margin-top: 14px; }
+  .intro-charter--b .why-actions { margin-top: 20px; flex-direction: column-reverse; align-items: stretch; gap: 18px; }
+  .intro-charter--b .why-actions .btn-primary { width: 100%; }
+}
+@media (max-width: 600px) {
+  .intro-charter--b { padding: 48px 20px; }
+  .intro-thumb { width: 50px; height: 50px; }
+  .intro-thumbs { gap: 8px; }
+  .why-list li { font-size: 1rem; }
 }
