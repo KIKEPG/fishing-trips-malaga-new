@@ -2358,3 +2358,163 @@ body > section:nth-of-type(n+3), body > footer {
   .intro-thumbs { gap: 8px; }
   .why-list li { font-size: 1rem; }
 }
+
+/* Section: Everything About (home) — foto a la izquierda y panel azul del hero con 6 tarjetas.
+   En tablet y móvil: título sobre la foto y tarjetas en carrusel horizontal con dots. */
+.ea-section {
+  display: grid;
+  grid-template-columns: minmax(0, 44fr) minmax(0, 56fr);
+  background: #0A6F9E;
+  color: #fff;
+  overflow: hidden;
+}
+.ea-media { position: relative; min-height: 100%; }
+.ea-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+}
+.ea-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(10,111,158,0) 72%, rgba(10,111,158,0.55) 100%);
+  pointer-events: none;
+}
+.ea-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 32px;
+  max-width: 860px;
+  padding: 88px 64px;
+}
+.ea-title {
+  margin: 0;
+  font-size: 2.5rem;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+.ea-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.ea-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 22px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.22);
+}
+.ea-card-icon {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.16);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ea-card-text { display: flex; flex-direction: column; gap: 6px; }
+.ea-card-title { margin: 0; font-size: 1.0625rem; line-height: 1.3; font-weight: 600; color: #fff; }
+.ea-card-text p { margin: 0; font-size: 0.9rem; line-height: 1.55; color: rgba(255,255,255,0.92); }
+.ea-nav { display: none; }
+.ea-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; }
+.ea-faq-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 0 22px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(255,255,255,0.6);
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+.ea-faq-link:hover { background: rgba(255,255,255,0.16); border-color: #fff; color: #fff; }
+.ea-faq-link:focus-visible, .ea-dot:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+/* El salto a #faq deja el título visible bajo la cabecera fija */
+#faq { scroll-margin-top: 96px; }
+
+@media (max-width: 1280px) {
+  .ea-panel { padding: 72px 40px; }
+  .ea-title { font-size: 2.2rem; }
+}
+@media (max-width: 1024px) {
+  .ea-section { display: block; }
+  .ea-media { height: 520px; min-height: 0; }
+  .ea-media img { object-position: center 12%; }
+  .ea-media::after { background: linear-gradient(180deg, rgba(10,111,158,0) 35%, rgba(10,111,158,0.75) 68%, #0A6F9E 100%); }
+  .ea-panel { position: relative; max-width: none; gap: 0; margin-top: -104px; padding: 0 0 48px; }
+  .ea-title { padding: 0 32px; font-size: 2.1rem; line-height: 1.18; }
+  .ea-grid {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+    padding: 0 32px 4px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-left: 32px;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+  }
+  .ea-grid::-webkit-scrollbar { display: none; }
+  .ea-grid::after { content: ""; flex: none; width: 20px; }
+  .ea-card { flex: none; width: 300px; flex-direction: column; gap: 14px; scroll-snap-align: start; }
+  .ea-nav { display: flex; align-items: center; justify-content: space-between; margin-top: 14px; padding: 0 32px; }
+  .ea-dots { display: flex; align-items: center; gap: 2px; margin-left: -10px; }
+  .ea-dot {
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border: 0;
+    background: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+  .ea-dot::before {
+    content: "";
+    display: block;
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.45);
+    transition: width 0.3s ease, background-color 0.3s ease;
+  }
+  .ea-dot.is-active::before { width: 24px; background: #fff; }
+  .ea-swipe { display: flex; align-items: center; gap: 6px; font-size: 0.8rem; color: rgba(255,255,255,0.88); }
+  .ea-actions { padding: 26px 32px 0; }
+}
+@media (max-width: 768px) {
+  .ea-media { height: 460px; }
+  .ea-media img { object-position: center 25%; }
+  .ea-panel { margin-top: -96px; padding-bottom: 44px; }
+  .ea-title { padding: 0 20px; font-size: 1.75rem; }
+  .ea-grid { padding: 0 20px 4px; scroll-padding-left: 20px; margin-top: 14px; }
+  .ea-grid::after { width: 8px; }
+  .ea-card { width: min(300px, calc(100vw - 72px)); }
+  .ea-nav { padding: 0 20px; }
+  .ea-swipe { display: flex; }
+  .ea-actions { padding: 26px 20px 0; }
+  .ea-book { display: none !important; }
+  .ea-faq-link { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ea-dot::before, .ea-faq-link { transition: none; }
+}
+/* Al pulsar "Preguntas frecuentes" se pintan todas las secciones para que el salto sea exacto */
+.cv-off body > section, .cv-off body > footer { content-visibility: visible; }

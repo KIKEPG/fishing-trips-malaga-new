@@ -612,111 +612,31 @@
     </div>
   </section>
 
-  <!-- Stats Section -->
-  <section class="section section-dark stats-section">
-    <img src="/images/stats-bg.webp" alt="" class="stats-bg" width="900" height="1200" loading="lazy" aria-hidden="true">
-    <div class="stats-overlay" aria-hidden="true"></div>
-    <div class="stats-header">
-      <h2 class="eyebrow" style="color: #ffffff;">Todo sobre las salidas de pesca en Málaga</h2>
-      <p style="color: #ffffff;">Salimos varias millas mar adentro desde el puerto deportivo de Málaga, en busca de las mejores capturas del Mediterráneo.</p>
+  <!-- Everything About: foto + panel azul con 6 tarjetas (carrusel con dots en móvil) -->
+  <section class="ea-section">
+    <div class="ea-media">
+      <img src="/images/stats-bg.webp" alt="Pescadora mostrando un pez capturado en una salida de pesca en barco en Málaga" width="900" height="1200" loading="lazy">
     </div>
-    
-    <div class="stats-grid" id="statsGrid">
-      <div class="stat-card">
-        <span class="stat-icon stat-icon--orange"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-        <strong>Salidas a las 7:30h y 16:00h</strong>
+    <div class="ea-panel">
+      <h2 class="ea-title">Todo sobre las salidas de pesca en Málaga</h2>
+      <div class="ea-grid" id="eaGrid">
+        <article class="ea-card"><span class="ea-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div class="ea-card-text"><h3 class="ea-card-title">Dos salidas al día</h3><p>A las 7:30h y a las 16:00h desde El Candado, Málaga.</p></div></article>
+        <article class="ea-card"><span class="ea-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.8 2.8L16.5 9.5"/></svg></span><div class="ea-card-text"><h3 class="ea-card-title">Todo incluido, sin costes ocultos</h3><p>Equipo de pesca, comida, bebida fría, gasolina y tu captura limpia para llevártela.</p></div></article>
+        <article class="ea-card"><span class="ea-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span><div class="ea-card-text"><h3 class="ea-card-title">Sin licencia de pesca</h3><p>La licencia profesional del barco cubre a todo el grupo.</p></div></article>
+        <article class="ea-card"><span class="ea-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><div class="ea-card-text"><h3 class="ea-card-title">Para principiantes y niños</h3><p>El patrón te enseña antes de lanzar. No hace falta experiencia.</p></div></article>
+        <article class="ea-card"><span class="ea-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="3"/><path d="M12 22V8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/></svg></span><div class="ea-card-text"><h3 class="ea-card-title">Patrón local, más de 20 años en el mar</h3><p>Arturo: Patrón de Yate, Pro Staff de JLC Fishing y embajador de Yamaha Marine España.</p></div></article>
+        <article class="ea-card"><span class="ea-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17.5 19H8a5 5 0 1 1 1.3-9.83A6 6 0 0 1 21 12.5 4 4 0 0 1 17.5 19Z"/><path d="m9.5 15 2 2 3.5-3.5"/></svg></span><div class="ea-card-text"><h3 class="ea-card-title">¿Mal tiempo? Cambiamos la fecha</h3><p>Si el mar no permite pescar con seguridad y comodidad, pasamos tu salida a otra fecha sin coste.</p></div></article>
       </div>
-      <div class="stat-card">
-        <span class="stat-icon stat-icon--orange"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v18"/><path d="M5 3c5 2 8 6 8 11"/><path d="M13 14v3"/><path d="M17 3v6a2 2 0 002 2v10"/><path d="M21 3v6a2 2 0 01-2 2"/></svg></span>
-        <strong>Equipo de pesca, comida, bebida y gasolina incluidos</strong>
+      <div class="ea-nav">
+        <div class="ea-dots" id="eaDots" role="group" aria-label="Elige una tarjeta"><button type="button" class="ea-dot is-active" data-index="0" aria-label="Ir a la tarjeta 1 de 6" aria-current="true"></button><button type="button" class="ea-dot" data-index="1" aria-label="Ir a la tarjeta 2 de 6"></button><button type="button" class="ea-dot" data-index="2" aria-label="Ir a la tarjeta 3 de 6"></button><button type="button" class="ea-dot" data-index="3" aria-label="Ir a la tarjeta 4 de 6"></button><button type="button" class="ea-dot" data-index="4" aria-label="Ir a la tarjeta 5 de 6"></button><button type="button" class="ea-dot" data-index="5" aria-label="Ir a la tarjeta 6 de 6"></button></div>
+        <span class="ea-swipe" aria-hidden="true">Desliza<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </div>
-      <div class="stat-card">
-        <span class="stat-icon stat-icon--amber"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12M6 22h12"/><path d="M7 2c0 5 10 5 10 10S7 17 7 22"/><path d="M17 2c0 5-10 5-10 10s10 5 10 10"/></svg></span>
-        <strong>Excursión de pesca de 4 horas</strong>
-      </div>
-      <div class="stat-card">
-        <span class="stat-icon stat-icon--orange"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M2 21v-1a6 6 0 016-6h2a6 6 0 016 6v1"/><circle cx="18" cy="9" r="2.5"/><path d="M16 21v-1a4.5 4.5 0 015-4.5"/></svg></span>
-        <strong>Hasta 6 personas</strong>
-      </div>
-    </div>
-    <div class="stats-dots" id="statsDots" role="group" aria-label="Selector de tarjetas">
-      <button type="button" class="stats-dot is-active" data-index="0" aria-label="Ir a la tarjeta 1"></button>
-      <button type="button" class="stats-dot" data-index="1" aria-label="Ir a la tarjeta 2"></button>
-      <button type="button" class="stats-dot" data-index="2" aria-label="Ir a la tarjeta 3"></button>
-      <button type="button" class="stats-dot" data-index="3" aria-label="Ir a la tarjeta 4"></button>
-    </div>
-
-    <div class="stats-faq">
-      <div class="faq-list">
-        <div class="faq-item">
-          <h3 class="faq-question-heading"><button class="faq-question" id="xfaq-q-1" aria-expanded="false" aria-controls="xfaq-a-1">
-            <span>¿Qué incluye la excursión de pesca en Málaga?</span>
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-          </button></h3>
-          <div class="faq-answer" id="xfaq-a-1" role="region" aria-labelledby="xfaq-q-1">
-            La excursión de pesca en Málaga incluye patrón y guía local, todo el equipo de pesca deportiva (cañas, carretes, cebos y señuelos), comida, bebida fría y gasolina. Al volver a puerto te limpiamos la captura para que te la lleves. Sin suplementos ni pagos ocultos.
-          </div>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-question-heading"><button class="faq-question" id="xfaq-q-2" aria-expanded="false" aria-controls="xfaq-a-2">
-            <span>¿Necesito experiencia previa para pescar?</span>
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-          </button></h3>
-          <div class="faq-answer" id="xfaq-a-2" role="region" aria-labelledby="xfaq-q-2">
-            No hace falta experiencia previa: nuestras excursiones de pesca están pensadas para principiantes, niños y familias. Antes de lanzar, el patrón te enseña a cebar el anzuelo, a notar la picada y a recoger. Si ya practicas pesca deportiva, te lleva a técnicas más exigentes, como el jigging o el curricán.
-          </div>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-question-heading"><button class="faq-question" id="xfaq-q-3" aria-expanded="false" aria-controls="xfaq-a-3">
-            <span>¿Desde dónde sale el barco?</span>
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-          </button></h3>
-          <div class="faq-answer" id="xfaq-a-3" role="region" aria-labelledby="xfaq-q-3">
-            <p>El barco sale del <a href="https://share.google/WLvcuenLzACgzVrgT" target="_blank" rel="noopener">Puerto Deportivo El Candado (29018 Málaga)</a>, en la zona este de la ciudad, junto a El Palo y a pocos minutos del centro. Es un puerto pequeño y tranquilo, con acceso fácil en coche, taxi o a pie.</p>
-            <p>Desde El Candado navegamos varias millas mar adentro, hacia los caladeros de la costa malagueña.</p>
-            <p>Al volver, los chiringuitos y restaurantes de El Palo y Pedregalejo están a un paso para rematar el día.</p>
-          </div>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-question-heading"><button class="faq-question" id="xfaq-q-6" aria-expanded="false" aria-controls="xfaq-a-6">
-            <span>¿Qué es un charter de pesca y qué opciones hay en Málaga?</span>
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-          </button></h3>
-          <div class="faq-answer" id="xfaq-a-6" role="region" aria-labelledby="xfaq-q-6">
-            Un charter de pesca es el alquiler de un barco de pesca con patrón para salir a pescar al mar. Tienes dos opciones: el charter de pesca privado, con el barco entero para tu grupo de hasta 6 personas, o la salida de pesca compartida, en la que reservas solo tu plaza.
-          </div>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-question-heading"><button class="faq-question" id="xfaq-q-4" aria-expanded="false" aria-controls="xfaq-a-4">
-            <span>¿Necesito licencia de pesca para pescar en Málaga?</span>
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-          </button></h3>
-          <div class="faq-answer" id="xfaq-a-4" role="region" aria-labelledby="xfaq-q-4">
-            <div class="faq-answer-media">
-              <img src="/images/guide.webp" alt="Patrón y guía de pesca local de Fishing Trips Málaga" width="800" height="866" loading="lazy">
-              <div class="faq-answer-text">
-                <p>No necesitas licencia de pesca recreativa para pescar en nuestro barco: la salida se hace con la licencia profesional de pesca del barco, que cubre a todo el grupo. A bordo te acompaña Arturo, patrón y guía de pesca:</p>
-                <ul class="faq-answer-list">
-                    <li>Patrón de Yate con más de 20 años pescando en el Mediterráneo</li>
-                    <li>Miembro del Pro Staff de JLC Fishing</li>
-                    <li>Embajador oficial de Yamaha Marine España</li>
-                    <li>Conoce los bajos y caladeros de la Costa del Sol</li>
-                    <li>Elige técnica y zona según la temporada y lo que está entrando</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-question-heading"><button class="faq-question" id="xfaq-q-5" aria-expanded="false" aria-controls="xfaq-a-5">
-            <span>¿Cómo reservo mi salida de pesca en Málaga?</span>
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-          </button></h3>
-          <div class="faq-answer" id="xfaq-a-5" role="region" aria-labelledby="xfaq-q-5">
-            <p>La excursión de pesca se reserva por <a href="#" class="sf-wa-trigger">WhatsApp</a>, indicando fechas, turno (7:30 o 16:00) y número de personas. Te confirmamos la disponibilidad y te ayudamos a elegir entre charter de pesca privado o salida compartida.</p>
-            <p>La reserva se asegura con una señal del 20%, y el resto se paga el mismo día, antes de zarpar.</p>
-          </div>
-        </div>
+      <div class="ea-actions">
+        <button class="btn-primary sf-wa-trigger ea-book">
+          <svg class="fa-icon fa-whatsapp" width="0.875em" height="1em" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="#fa-whatsapp"/></svg>
+          Reservar Pesca
+        </button>
+        <a href="#faq" class="ea-faq-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17h.01"/></svg>Preguntas frecuentes</a>
       </div>
     </div>
   </section>
@@ -1531,7 +1451,7 @@
   </section>
 
   <!-- FAQ Section -->
-  <section class="faq-section">
+  <section class="faq-section" id="faq">
     <img src="/images/catch7.webp" alt="" class="faq-bg" width="500" height="667" loading="lazy" aria-hidden="true">
     <div class="faq-overlay" aria-hidden="true"></div>
     <div class="faq-text">
@@ -1541,6 +1461,75 @@
     </div>
     
     <div class="faq-list">
+      <div class="faq-item">
+        <h3 class="faq-question-heading"><button class="faq-question" id="faq-q-x1" aria-expanded="false" aria-controls="faq-a-x1">
+          <span>¿Qué incluye la excursión de pesca en Málaga?</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button></h3>
+        <div class="faq-answer" id="faq-a-x1" role="region" aria-labelledby="faq-q-x1">
+          La excursión de pesca en Málaga incluye patrón y guía local, todo el equipo de pesca deportiva (cañas, carretes, cebos y señuelos), comida, bebida fría y gasolina. Al volver a puerto te limpiamos la captura para que te la lleves. Sin suplementos ni pagos ocultos.
+        </div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-question-heading"><button class="faq-question" id="faq-q-x2" aria-expanded="false" aria-controls="faq-a-x2">
+          <span>¿Necesito experiencia previa para pescar?</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button></h3>
+        <div class="faq-answer" id="faq-a-x2" role="region" aria-labelledby="faq-q-x2">
+          No hace falta experiencia previa: nuestras excursiones de pesca están pensadas para principiantes, niños y familias. Antes de lanzar, el patrón te enseña a cebar el anzuelo, a notar la picada y a recoger. Si ya practicas pesca deportiva, te lleva a técnicas más exigentes, como el jigging o el curricán.
+        </div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-question-heading"><button class="faq-question" id="faq-q-x3" aria-expanded="false" aria-controls="faq-a-x3">
+          <span>¿Desde dónde sale el barco?</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button></h3>
+        <div class="faq-answer" id="faq-a-x3" role="region" aria-labelledby="faq-q-x3">
+          <p>El barco sale del <a href="https://share.google/WLvcuenLzACgzVrgT" target="_blank" rel="noopener">Puerto Deportivo El Candado (29018 Málaga)</a>, en la zona este de la ciudad, junto a El Palo y a pocos minutos del centro. Es un puerto pequeño y tranquilo, con acceso fácil en coche, taxi o a pie.</p>
+          <p>Desde El Candado navegamos varias millas mar adentro, hacia los caladeros de la costa malagueña.</p>
+          <p>Al volver, los chiringuitos y restaurantes de El Palo y Pedregalejo están a un paso para rematar el día.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-question-heading"><button class="faq-question" id="faq-q-x6" aria-expanded="false" aria-controls="faq-a-x6">
+          <span>¿Qué es un charter de pesca y qué opciones hay en Málaga?</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button></h3>
+        <div class="faq-answer" id="faq-a-x6" role="region" aria-labelledby="faq-q-x6">
+          Un charter de pesca es el alquiler de un barco de pesca con patrón para salir a pescar al mar. Tienes dos opciones: el charter de pesca privado, con el barco entero para tu grupo de hasta 6 personas, o la salida de pesca compartida, en la que reservas solo tu plaza.
+        </div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-question-heading"><button class="faq-question" id="faq-q-x4" aria-expanded="false" aria-controls="faq-a-x4">
+          <span>¿Necesito licencia de pesca para pescar en Málaga?</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button></h3>
+        <div class="faq-answer" id="faq-a-x4" role="region" aria-labelledby="faq-q-x4">
+          <div class="faq-answer-media">
+            <img src="/images/guide.webp" alt="Patrón y guía de pesca local de Fishing Trips Málaga" width="800" height="866" loading="lazy">
+            <div class="faq-answer-text">
+              <p>No necesitas licencia de pesca recreativa para pescar en nuestro barco: la salida se hace con la licencia profesional de pesca del barco, que cubre a todo el grupo. A bordo te acompaña Arturo, patrón y guía de pesca:</p>
+              <ul class="faq-answer-list">
+                  <li>Patrón de Yate con más de 20 años pescando en el Mediterráneo</li>
+                  <li>Miembro del Pro Staff de JLC Fishing</li>
+                  <li>Embajador oficial de Yamaha Marine España</li>
+                  <li>Conoce los bajos y caladeros de la Costa del Sol</li>
+                  <li>Elige técnica y zona según la temporada y lo que está entrando</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-question-heading"><button class="faq-question" id="faq-q-x5" aria-expanded="false" aria-controls="faq-a-x5">
+          <span>¿Cómo reservo mi salida de pesca en Málaga?</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button></h3>
+        <div class="faq-answer" id="faq-a-x5" role="region" aria-labelledby="faq-q-x5">
+          <p>La excursión de pesca se reserva por <a href="#" class="sf-wa-trigger">WhatsApp</a>, indicando fechas, turno (7:30 o 16:00) y número de personas. Te confirmamos la disponibilidad y te ayudamos a elegir entre charter de pesca privado o salida compartida.</p>
+          <p>La reserva se asegura con una señal del 20%, y el resto se paga el mismo día, antes de zarpar.</p>
+        </div>
+      </div>
       <div class="faq-item">
         <h3 class="faq-question-heading"><button class="faq-question" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1">
           <span>¿Tenemos que llevarnos comida y bebida durante la pesca en Málaga?</span>
@@ -1983,6 +1972,59 @@
             left: card.offsetLeft - (grid.clientWidth - card.offsetWidth) / 2,
             behavior: 'smooth'
           });
+        });
+      });
+    })();
+
+    // ---- "Everything About": dots del carrusel de tarjetas (móvil y tablet) ----
+    (function () {
+      const grid = document.getElementById('eaGrid');
+      const dotsWrap = document.getElementById('eaDots');
+      if (!grid || !dotsWrap) return;
+      const cards = Array.from(grid.querySelectorAll('.ea-card'));
+      const dots = Array.from(dotsWrap.querySelectorAll('.ea-dot'));
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      // Botón "Preguntas frecuentes": las secciones intermedias usan content-visibility:auto y su
+      // altura real aún no se conoce, así que se pintan antes de saltar para caer justo en las FAQs
+      const faqLink = document.querySelector('.ea-faq-link');
+      const faqSection = document.getElementById('faq');
+      if (faqLink && faqSection) {
+        faqLink.addEventListener('click', (e) => {
+          e.preventDefault();
+          document.documentElement.classList.add('cv-off');
+          requestAnimationFrame(() => {
+            faqSection.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+            history.replaceState(null, '', '#faq');
+          });
+        });
+      }
+      function setActive(index) {
+        dots.forEach((dot, i) => {
+          dot.classList.toggle('is-active', i === index);
+          if (i === index) dot.setAttribute('aria-current', 'true'); else dot.removeAttribute('aria-current');
+        });
+      }
+      let ticking = false;
+      grid.addEventListener('scroll', () => {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+          ticking = false;
+          const start = cards[0].offsetLeft;
+          let closest = 0, best = Infinity;
+          cards.forEach((card, i) => {
+            const dist = Math.abs(card.offsetLeft - start - grid.scrollLeft);
+            if (dist < best) { best = dist; closest = i; }
+          });
+          // Al llegar al final, la última tarjeta no puede alinearse al inicio: se marca el último dot
+          if (grid.scrollLeft + grid.clientWidth >= grid.scrollWidth - 4) closest = cards.length - 1;
+          setActive(closest);
+        });
+      }, { passive: true });
+      dots.forEach((dot, i) => {
+        dot.addEventListener('click', () => {
+          grid.scrollTo({ left: cards[i].offsetLeft - cards[0].offsetLeft, behavior: reduce ? 'auto' : 'smooth' });
+          setActive(i);
         });
       });
     })();
