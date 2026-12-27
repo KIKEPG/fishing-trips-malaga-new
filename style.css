@@ -404,9 +404,11 @@ video.hero-bg { object-position: 50% 38%; }
   .hero-content .h1 { font-size: 3rem; }
 }
 @media (max-width: 768px) {
-  .hero { height: 100svh; min-height: 680px; max-height: 920px; }
+  /* El hero ocupa al menos la pantalla y crece si el texto no cabe: así nunca queda
+     texto bajo la cabecera fija (88px) en móviles bajos (iPhone SE, Android 360x640…) */
+  .hero { height: auto; min-height: 100vh; min-height: 100svh; max-height: none; }
   .hero-overlay { background: linear-gradient(180deg, rgba(10,111,158,0.35) 0%, rgba(34,191,255,0) 14%, rgba(34,191,255,0) 30%, rgba(34,191,255,0.55) 44%, rgba(14,135,190,0.9) 60%, #0A6F9E 78%, #0A6F9E 100%); }
-  .hero-content { padding: 0 20px 32px; gap: 16px; }
+  .hero-content { padding: 116px 20px 32px; gap: 16px; }
   .hero-content h1.eyebrow { padding: 6px 16px; background: rgba(255,255,255,0.85); font-size: 0.72rem; }
   .hero-content .h1 { font-size: 2.1rem; line-height: 1.15; margin-top: -4px; }
   .hero p { font-size: 0.95rem; line-height: 1.6; color: rgba(255,255,255,0.88); }
