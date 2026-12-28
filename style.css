@@ -2586,8 +2586,8 @@ body > section:nth-of-type(n+3), body > footer {
   transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 .tm-google:hover { border-color: #14203F; background: #F8F6F1; color: #14203F; }
-.tm-google-g { width: 24px; height: 24px; flex: none; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; }
-.tm-google-g img { width: 14px; height: 14px; display: block; }
+.tm-google-g { width: 26px; height: 26px; flex: none; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; }
+.tm-google-g img { width: 22px; height: 22px; display: block; }
 .tm-google:focus-visible, .tm-dot:focus-visible, .tm-grid:focus-visible { outline: 3px solid #22BFFF; outline-offset: 3px; }
 
 @media (max-width: 1280px) {
