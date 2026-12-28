@@ -2520,3 +2520,11 @@ body > section:nth-of-type(n+3), body > footer {
 }
 /* Al pulsar "Preguntas frecuentes" se pintan todas las secciones para que el salto sea exacto */
 .cv-off body > section, .cv-off body > footer { content-visibility: visible; }
+/* Everything About: párrafo de entrada bajo el título */
+.ea-intro { margin: -14px 0 0; max-width: 62ch; font-size: 1.0625rem; line-height: 1.65; color: rgba(255,255,255,0.92); }
+@media (max-width: 1024px) {
+  .ea-intro { margin: 12px 0 0; padding: 0 32px; max-width: none; font-size: 1rem; }
+}
+@media (max-width: 768px) {
+  .ea-intro { padding: 0 20px; font-size: 0.95rem; line-height: 1.6; }
+}
